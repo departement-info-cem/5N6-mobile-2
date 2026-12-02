@@ -24,8 +24,6 @@ relié au même poste que l'émulateur Firestore.
 2. Démarrez les émulateurs Firebase avec `firebase emulators:start`.
 3. Ouvrez l'interface des émulateurs à l'adresse affichée dans le terminal, normalement `http://localhost:4000`.
 
-:::
-
 ## Exercice : écrire hors ligne
 
 La démo affiche une liste de documents ainsi qu'un état textuel pour chaque document et pour le flux Firestore.
