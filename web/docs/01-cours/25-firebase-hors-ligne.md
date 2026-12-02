@@ -17,7 +17,7 @@ hide_table_of_contents: true
 
 ## Préparer la démo
 
-Cette activité utilise le projet [firestore hors ligne](https://github.com/departement-info-cem/5N6-mobile-2/releases/latest/download/firestore_hors_ligne.zip) : 
+Cette activité utilise le projet [firestore hors ligne](https://github.com/departement-info-cem/5N6-mobile-2/releases/latest/download/code-firestore_hors_ligne.zip) : 
 relié au même poste que l'émulateur Firestore.
 
 1. La démo doit être exécutée sur un **émulateur Android**
