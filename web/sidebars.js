@@ -279,7 +279,7 @@ const sidebars = {
       type: "doc",
       label: "14.2 - Remise TP4 + Intégration 🔨 - Travail sur le TP",
       className: "remise-tp4",
-      id: "tp/tp4",
+      id: "cours/integration",
       customProps: {
         avancementLabel: "TP4",
         avancement: 1,
