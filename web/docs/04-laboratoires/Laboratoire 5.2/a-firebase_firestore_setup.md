@@ -209,6 +209,34 @@ StreamBuilder<QuerySnapshot>(
 
 Testez en ajoutant des documents dans la console Firebase — ils apparaîtront en temps réel!
 
+Pour écouter **un seul document**, appelez `snapshots()` sur `doc()`. Vous recevez alors un `DocumentSnapshot` au lieu d'un `QuerySnapshot`:
+
+```dart
+StreamBuilder<DocumentSnapshot>(
+  stream: FirebaseFirestore.instance.collection('users').doc('user1').snapshots(),
+  builder: (context, snapshot) {
+    if (snapshot.hasError) {
+      return Text('Erreur: ${snapshot.error}');
+    }
+
+    if (!snapshot.hasData) {
+      return Text('Chargement...');
+    }
+
+    // data() retourne null si le document n'existe pas
+    final user = snapshot.data!.data() as Map<String, dynamic>?;
+    if (user == null) {
+      return Text('Document introuvable');
+    }
+
+    return ListTile(
+      title: Text(user['name']),
+      subtitle: Text(user['email']),
+    );
+  },
+)
+```
+
 ### Étape 8 - Mettre à jour et supprimer
 
 Pour mettre à jour un document:
