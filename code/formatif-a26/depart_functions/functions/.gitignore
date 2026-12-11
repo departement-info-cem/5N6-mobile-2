@@ -1,0 +1,5 @@
+# JavaScript compilé à partir de src/ (npm run build)
+lib/
+
+node_modules/
+*.local
