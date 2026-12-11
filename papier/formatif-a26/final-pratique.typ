@@ -38,7 +38,7 @@
 
 == Synthèse : Interface graphique, Firestore et Storage
 
-- Le projet de départ `depart_final` est fourni.
+- Le projet de départ `depart_firestore` est fourni.
 - installer Android 34 : `sdkmanager "platforms;android-34" "build-tools;34.0.0"`
 - démarrer les émulateurs : `firebase emulators:start`
 - La console des émulateurs est disponible à #link("http://127.0.0.1:4000/")[http://127.0.0.1:4000/].
